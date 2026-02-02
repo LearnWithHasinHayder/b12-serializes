@@ -1,0 +1,352 @@
+[
+  {
+    "model": "demo.advertisement",
+    "pk": 1,
+    "fields": {
+      "name": "John Smith",
+      "email": "john.smith@email.com",
+      "item": "iPhone 14 Pro",
+      "description": "Excellent condition, original box and accessories included",
+      "expected_price": "850.00",
+      "photo": "ads/iphone_14_pro.jpg",
+      "is_approved": true,
+      "created_at": "2026-02-01T10:00:00Z"
+    }
+  },
+  {
+    "model": "demo.advertisement",
+    "pk": 2,
+    "fields": {
+      "name": "Sarah Johnson",
+      "email": "sarah.j@email.com",
+      "item": "MacBook Air M1",
+      "description": "2021 model, barely used, perfect condition",
+      "expected_price": "1200.00",
+      "photo": "ads/macbook_m1.jpg",
+      "is_approved": true,
+      "created_at": "2026-02-01T11:00:00Z"
+    }
+  },
+  {
+    "model": "demo.advertisement",
+    "pk": 3,
+    "fields": {
+      "name": "Michael Chen",
+      "email": "m.chen@email.com",
+      "item": "Sony WH-1000XM5 Headphones",
+      "description": "Noise canceling headphones, like new",
+      "expected_price": "320.00",
+      "photo": "ads/sony_headphones.jpg",
+      "is_approved": true,
+      "created_at": "2026-02-01T12:00:00Z"
+    }
+  },
+  {
+    "model": "demo.advertisement",
+    "pk": 4,
+    "fields": {
+      "name": "Emma Wilson",
+      "email": "emma.w@email.com",
+      "item": "iPad Pro 12.9 2022",
+      "description": "256GB, with Apple Pencil and case",
+      "expected_price": "700.00",
+      "photo": "ads/ipad_pro.jpg",
+      "is_approved": true,
+      "created_at": "2026-02-01T13:00:00Z"
+    }
+  },
+  {
+    "model": "demo.advertisement",
+    "pk": 5,
+    "fields": {
+      "name": "David Brown",
+      "email": "d.brown@email.com",
+      "item": "Canon EOS R5 Camera",
+      "description": "Professional mirrorless camera with lenses",
+      "expected_price": "2500.00",
+      "photo": "ads/canon_camera.jpg",
+      "is_approved": true,
+      "created_at": "2026-02-01T14:00:00Z"
+    }
+  },
+  {
+    "model": "demo.advertisement",
+    "pk": 6,
+    "fields": {
+      "name": "Lisa Anderson",
+      "email": "lisa.a@email.com",
+      "item": "Dell XPS 15 Laptop",
+      "description": "Intel i7, 16GB RAM, RTX 3060, excellent condition",
+      "expected_price": "1100.00",
+      "photo": "ads/dell_xps.jpg",
+      "is_approved": true,
+      "created_at": "2026-02-01T15:00:00Z"
+    }
+  },
+  {
+    "model": "demo.advertisement",
+    "pk": 7,
+    "fields": {
+      "name": "James Martinez",
+      "email": "j.martinez@email.com",
+      "item": "Samsung 65\" QLED TV",
+      "description": "4K smart TV, wall mount included",
+      "expected_price": "900.00",
+      "photo": "ads/samsung_tv.jpg",
+      "is_approved": true,
+      "created_at": "2026-02-01T16:00:00Z"
+    }
+  },
+  {
+    "model": "demo.advertisement",
+    "pk": 8,
+    "fields": {
+      "name": "Rachel Green",
+      "email": "rachel.g@email.com",
+      "item": "Apple Watch Series 8",
+      "description": "Cellular model, all accessories included",
+      "expected_price": "380.00",
+      "photo": "ads/apple_watch.jpg",
+      "is_approved": false,
+      "created_at": "2026-02-01T17:00:00Z"
+    }
+  },
+  {
+    "model": "demo.advertisement",
+    "pk": 9,
+    "fields": {
+      "name": "Kevin Taylor",
+      "email": "k.taylor@email.com",
+      "item": "Gaming PC Setup",
+      "description": "RTX 4080, i9-13900K, 32GB RAM, water cooled",
+      "expected_price": "2800.00",
+      "photo": "ads/gaming_pc.jpg",
+      "is_approved": true,
+      "created_at": "2026-02-01T18:00:00Z"
+    }
+  },
+  {
+    "model": "demo.advertisement",
+    "pk": 10,
+    "fields": {
+      "name": "Amanda White",
+      "email": "amanda.w@email.com",
+      "item": "DJI Air 3 Drone",
+      "description": "Nearly new, with extra batteries and filters",
+      "expected_price": "1400.00",
+      "photo": "ads/dji_drone.jpg",
+      "is_approved": true,
+      "created_at": "2026-02-01T19:00:00Z"
+    }
+  },
+  {
+    "model": "demo.advertisement",
+    "pk": 11,
+    "fields": {
+      "name": "Christopher Lee",
+      "email": "c.lee@email.com",
+      "item": "Sony A7IV Camera",
+      "description": "Full frame mirrorless, 2 lenses included",
+      "expected_price": "1800.00",
+      "photo": "ads/sony_camera.jpg",
+      "is_approved": false,
+      "created_at": "2026-02-01T20:00:00Z"
+    }
+  },
+  {
+    "model": "demo.advertisement",
+    "pk": 12,
+    "fields": {
+      "name": "Victoria Harris",
+      "email": "v.harris@email.com",
+      "item": "Dyson V15 Vacuum",
+      "description": "Cordless, excellent suction, like new",
+      "expected_price": "600.00",
+      "photo": "ads/dyson_vacuum.jpg",
+      "is_approved": true,
+      "created_at": "2026-02-01T21:00:00Z"
+    }
+  },
+  {
+    "model": "demo.advertisement",
+    "pk": 13,
+    "fields": {
+      "name": "Brandon Clark",
+      "email": "b.clark@email.com",
+      "item": "Oculus Quest 3",
+      "description": "256GB, rarely used, all controllers",
+      "expected_price": "450.00",
+      "photo": "ads/oculus_quest.jpg",
+      "is_approved": true,
+      "created_at": "2026-02-01T22:00:00Z"
+    }
+  },
+  {
+    "model": "demo.advertisement",
+    "pk": 14,
+    "fields": {
+      "name": "Stephanie Rogers",
+      "email": "s.rogers@email.com",
+      "item": "Nintendo Switch OLED",
+      "description": "White model, games and accessories included",
+      "expected_price": "380.00",
+      "photo": "ads/switch_oled.jpg",
+      "is_approved": true,
+      "created_at": "2026-02-01T23:00:00Z"
+    }
+  },
+  {
+    "model": "demo.advertisement",
+    "pk": 15,
+    "fields": {
+      "name": "Nathan Garcia",
+      "email": "n.garcia@email.com",
+      "item": "Sony PS5",
+      "description": "Disc edition, 2 controllers, 3 games",
+      "expected_price": "500.00",
+      "photo": "ads/ps5_console.jpg",
+      "is_approved": false,
+      "created_at": "2026-02-02T00:00:00Z"
+    }
+  },
+  {
+    "model": "demo.advertisement",
+    "pk": 16,
+    "fields": {
+      "name": "Jennifer Thomas",
+      "email": "j.thomas@email.com",
+      "item": "Bose QuietComfort 45",
+      "description": "Noise canceling earbuds, like new condition",
+      "expected_price": "280.00",
+      "photo": "ads/bose_earbuds.jpg",
+      "is_approved": true,
+      "created_at": "2026-02-02T01:00:00Z"
+    }
+  },
+  {
+    "model": "demo.advertisement",
+    "pk": 17,
+    "fields": {
+      "name": "Matthew Jackson",
+      "email": "m.jackson@email.com",
+      "item": "HP Spectre x360 Laptop",
+      "description": "Intel i7, touch screen, pen included",
+      "expected_price": "950.00",
+      "photo": "ads/hp_spectre.jpg",
+      "is_approved": true,
+      "created_at": "2026-02-02T02:00:00Z"
+    }
+  },
+  {
+    "model": "demo.advertisement",
+    "pk": 18,
+    "fields": {
+      "name": "Olivia Martin",
+      "email": "o.martin@email.com",
+      "item": "LG 27\" 4K Monitor",
+      "description": "USB-C, Thunderbolt, perfect for productivity",
+      "expected_price": "550.00",
+      "photo": "ads/lg_monitor.jpg",
+      "is_approved": true,
+      "created_at": "2026-02-02T03:00:00Z"
+    }
+  },
+  {
+    "model": "demo.advertisement",
+    "pk": 19,
+    "fields": {
+      "name": "Ryan Thompson",
+      "email": "r.thompson@email.com",
+      "item": "Mechanical Gaming Keyboard",
+      "description": "RGB backlit, Cherry MX switches, excellent quality",
+      "expected_price": "150.00",
+      "photo": "ads/gaming_keyboard.jpg",
+      "is_approved": true,
+      "created_at": "2026-02-02T04:00:00Z"
+    }
+  },
+  {
+    "model": "demo.advertisement",
+    "pk": 20,
+    "fields": {
+      "name": "Nicole Davis",
+      "email": "n.davis@email.com",
+      "item": "Logitech MX Master 3S Mouse",
+      "description": "Ergonomic, multi-device, like new",
+      "expected_price": "95.00",
+      "photo": "ads/logitech_mouse.jpg",
+      "is_approved": true,
+      "created_at": "2026-02-02T05:00:00Z"
+    }
+  },
+  {
+    "model": "demo.advertisement",
+    "pk": 21,
+    "fields": {
+      "name": "Eric Walker",
+      "email": "e.walker@email.com",
+      "item": "Rode Wireless Microphone Kit",
+      "description": "Professional lavalier mic, perfect for streaming",
+      "expected_price": "200.00",
+      "photo": "ads/rode_microphone.jpg",
+      "is_approved": false,
+      "created_at": "2026-02-02T06:00:00Z"
+    }
+  },
+  {
+    "model": "demo.advertisement",
+    "pk": 22,
+    "fields": {
+      "name": "Angela Hall",
+      "email": "a.hall@email.com",
+      "item": "Elgato Key Light",
+      "description": "Smart lighting for streaming, 2 units available",
+      "expected_price": "350.00",
+      "photo": "ads/elgato_light.jpg",
+      "is_approved": true,
+      "created_at": "2026-02-02T07:00:00Z"
+    }
+  },
+  {
+    "model": "demo.advertisement",
+    "pk": 23,
+    "fields": {
+      "name": "Daniel Rivera",
+      "email": "d.rivera@email.com",
+      "item": "Logitech Webcam Pro",
+      "description": "1080p HD, auto-focus, great for video calls",
+      "expected_price": "120.00",
+      "photo": "ads/logitech_webcam.jpg",
+      "is_approved": true,
+      "created_at": "2026-02-02T08:00:00Z"
+    }
+  },
+  {
+    "model": "demo.advertisement",
+    "pk": 24,
+    "fields": {
+      "name": "Melissa Scott",
+      "email": "m.scott@email.com",
+      "item": "Samsung 1TB SSD External",
+      "description": "Portable, fast transfer speeds, barely used",
+      "expected_price": "80.00",
+      "photo": "ads/samsung_ssd.jpg",
+      "is_approved": true,
+      "created_at": "2026-02-02T09:00:00Z"
+    }
+  },
+  {
+    "model": "demo.advertisement",
+    "pk": 25,
+    "fields": {
+      "name": "Andrew Phillips",
+      "email": "a.phillips@email.com",
+      "item": "CalDigit Thunderbolt Dock",
+      "description": "15-in-1 dock, Mac and PC compatible",
+      "expected_price": "250.00",
+      "photo": "ads/caldigit_dock.jpg",
+      "is_approved": true,
+      "created_at": "2026-02-02T10:00:00Z"
+    }
+  }
+]
