@@ -1,9 +1,12 @@
 from django.shortcuts import render
 from rest_framework.views import APIView
 from rest_framework.response import Response
-from rest_framework import status
+from rest_framework import status, viewsets
 from .models import Advertisement
 from .serializers import AdvertisementSerializer
+from django.db.models import Q
+from django_filters.rest_framework import DjangoFilterBackend
+
 # from django.utils.decorators import method_decorator
 # from django.views.decorators.csrf import csrf_exempt
 # Create your views here.
@@ -16,6 +19,37 @@ def ad_submit(request):
     """HTML view to submit a new advertisement"""
     return render(request, 'demo/ad_submit.html')
 
+class HelloViewSet(viewsets.ViewSet):
+    def list(self, request):
+        return Response({"message": "List called"})
+    
+    def create(self, request):
+        return Response({"message": "Create called"})
+    
+    def retrieve(self, request, pk=None):
+        return Response({"message": f"Retrieve {pk}"})
+    
+class AdModelViewSet(viewsets.ModelViewSet):
+# class AdModelViewSet(viewsets.ReadOnlyModelViewSet):
+    # queryset = Advertisement.objects.all().filter(is_approved=True)
+    serializer_class = AdvertisementSerializer
+    filter_backends = [DjangoFilterBackend]
+    filterset_fields = {
+        'expected_price':['exact', 'gte', 'lte'],
+        'item':['icontains'],
+        'description':['icontains']
+    }
+    
+    def get_queryset(self):
+        queryset = Advertisement.objects.all().filter(is_approved=True)
+        
+        # query = self.request.GET.get('q')
+        # if query:
+        #     queryset = queryset.filter(
+        #         Q(item__icontains=query) |
+        #         Q(description__icontains=query)                 
+        #     )
+        return queryset
 
 # @method_decorator(csrf_exempt, name='dispatch')
 class AdListView(APIView):
