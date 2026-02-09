@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JWT Profile Demo</title>
+</head>
+<body>
+
+  <h2>User Profile</h2>
+  <button onclick="getProfile()">Load Profile</button>
+
+  <p><strong>Username:</strong> <span id="username">-</span></p>
+  <p><strong>Email:</strong> <span id="email">-</span></p>
+  <p id="error" style="color:red;"></p>
+
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+
+  <script>
+    function getProfile() {
+      const accessToken = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzcwNjUyMjc0LCJpYXQiOjE3NzA2NTE5NzQsImp0aSI6IjZhYmJhNjVkZDA0YjQzMmM5YjJhODQwYTg3NzM1NzlhIiwidXNlcl9pZCI6IjEifQ.n8riJMUTLZZl7bScRd9LOez3-Z-bEw97zefMA0TPFQs";
+
+      axios.get("http://127.0.0.1:8000/demo/profile/", {
+        headers: {
+          Authorization: "Bearer " + accessToken
+        }
+      })
+      .then(response => {
+        document.getElementById("username").textContent = response.data.username;
+        document.getElementById("email").textContent = response.data.email;
+        document.getElementById("error").textContent = "";
+      })
+      .catch(error => {
+        document.getElementById("username").textContent = "-";
+        document.getElementById("email").textContent = "-";
+
+        if (error.response) {
+          document.getElementById("error").textContent =
+            "Unauthorized or token expired (Status: " + error.response.status + ")";
+        } else {
+          document.getElementById("error").textContent = "Network error";
+        }
+      });
+    }
+  </script>
+
+</body>
+</html>

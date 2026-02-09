@@ -6,6 +6,7 @@ from .models import Advertisement
 from .serializers import AdvertisementSerializer
 from django.db.models import Q
 from django_filters.rest_framework import DjangoFilterBackend
+from rest_framework.permissions import IsAuthenticated
 
 # from django.utils.decorators import method_decorator
 # from django.views.decorators.csrf import csrf_exempt
@@ -18,6 +19,10 @@ def ad_listing(request):
 def ad_submit(request):
     """HTML view to submit a new advertisement"""
     return render(request, 'demo/ad_submit.html')
+
+def profile_check(request):
+    """HTML view to display all approved advertisements"""
+    return render(request, 'demo/profile.html')
 
 class HelloViewSet(viewsets.ViewSet):
     def list(self, request):
@@ -88,3 +93,14 @@ class AdDetailView(APIView):
                 {"error": "Advertisement not found or not approved yet"},
                 status=status.HTTP_404_NOT_FOUND
             )
+            
+            
+class ProfileView(APIView):
+    permission_classes = [IsAuthenticated]
+    
+    def get(self, request):
+        user = request.user
+        return Response({
+            "username": user.username,
+            "email": user.email
+        })
